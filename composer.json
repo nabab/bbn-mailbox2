@@ -1,0 +1,17 @@
+{
+  "name": "bbn/mailbox2",
+  "homepage": "https://codeberg.org/bbn/mailbox2",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Thomas Nabet",
+      "email": "thomas.nabet@gmail.com",
+      "homepage": "https://bbn.solutions",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "php": ">=8.5",
+    "bbn/bbn": "dev-master"
+  }
+}
